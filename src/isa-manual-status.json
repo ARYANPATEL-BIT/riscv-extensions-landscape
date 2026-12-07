@@ -1,7 +1,7 @@
 {
   "source": {
     "repo": "riscv/riscv-isa-manual",
-    "commit": "3142f66fd71c7ea0326b3687072318aedab587f8"
+    "commit": "b5c67aeee77d1b7c2f5c31c5205f137c72863ade"
   },
   "volumes": {
     "unprivileged": {
@@ -695,6 +695,11 @@
         {
           "name": "ssdbltrp",
           "id": "ssdbltrp",
+          "version": "1.0"
+        },
+        {
+          "name": "ssctr",
+          "id": "ssctr",
           "version": "1.0"
         },
         {
