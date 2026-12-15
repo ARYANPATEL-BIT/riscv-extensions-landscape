@@ -4,7 +4,7 @@
   "sources": {
     "udb": {
       "repo": "riscv/riscv-unified-db",
-      "commit": "af3eaf91a20d19d6d4ead9110f1ba3fb56a8035c",
+      "commit": "1b355fba8955bd61005f5ec9f428b8b702a4ff83",
       "branch": "main",
       "path": "spec/std/isa/param"
     }
@@ -4665,20 +4665,6 @@
         }
       },
       "src": "REPORT_ENCODING_IN_VSTVAL_ON_ILLEGAL_INSTRUCTION.yaml"
-    },
-    "REPORT_ENCODING_IN_VSTVAL_ON_VIRTUAL_INSTRUCTION": {
-      "name": "REPORT_ENCODING_IN_VSTVAL_ON_VIRTUAL_INSTRUCTION",
-      "long_name": null,
-      "description": "When true, `vstval` is written with the encoding of an instruction that causes an `VirualInstruction` exception. When false `vstval` is written with 0 when an `VirtualInstruction` exception occurs.",
-      "schema": {
-        "type": "boolean"
-      },
-      "definedBy": {
-        "extension": {
-          "name": "H"
-        }
-      },
-      "src": "REPORT_ENCODING_IN_VSTVAL_ON_VIRTUAL_INSTRUCTION.yaml"
     },
     "REPORT_GPA_IN_HTVAL_ON_GUEST_PAGE_FAULT": {
       "name": "REPORT_GPA_IN_HTVAL_ON_GUEST_PAGE_FAULT",
